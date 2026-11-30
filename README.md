@@ -10,6 +10,8 @@ How well does a model trained on three sites discriminate and calibrate at an un
 ## Data
 UCI Machine Learning Repository, Heart Disease (Detrano et al., 1989): https://archive.ics.uci.edu/dataset/45/heart+disease . 920 patients in total. Outcome: any angiographic disease (original `num` > 0). Predictors: age, sex, asymptomatic chest pain, resting blood pressure, cholesterol, fasting blood sugar, resting ECG, maximum heart rate, exercise angina, ST depression. `ca`, `thal` and `slope` are left out because they are mostly missing outside Cleveland. Cholesterol equal to 0 is treated as missing. The script downloads the data itself.
 
+Manual download (optional): get https://archive.ics.uci.edu/static/public/45/heart+disease.zip (or use the "Download" button on the UCI page above), unzip into this folder, and keep these four files: `processed.cleveland.data`, `processed.hungarian.data`, `processed.switzerland.data`, `processed.va.data`. Each is a comma-separated file with 14 columns and `?` for missing values, as described in `heart-disease.names`. The data are the original public, de-identified UCI files and are not stored in this repository.
+
 ## Methods
 - Logistic regression (median imputation, standardized predictors), trained on three sites, tested on the fourth, repeated for each site.
 - Discrimination: AUC with a 95% bootstrap CI (1,000 resamples).
