@@ -1,0 +1,5 @@
+test_site,n,prevalence,AUC,AUC_lo,AUC_hi,cal_slope,cal_in_the_large,brier,brier_after_intercept_update,predictors_used
+Cleveland,303,0.46,0.879,0.839,0.917,1.1,-0.4,0.145,0.139,10
+Hungarian,294,0.36,0.886,0.841,0.923,1.03,-1.01,0.151,0.123,10
+Switzerland,123,0.93,0.727,0.489,0.936,0.63,2.82,0.19,0.056,9
+VA Long Beach,200,0.74,0.751,0.665,0.826,0.57,0.17,0.169,0.167,10

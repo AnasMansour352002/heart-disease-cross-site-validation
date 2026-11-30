@@ -1,0 +1,23 @@
+Rows per site, % disease, % missing per predictor (all sites):
+                 n  pct_disease
+site                           
+Cleveland      303         45.9
+Hungarian      294         36.1
+Switzerland    123         93.5
+VA Long Beach  200         74.5
+site       Cleveland  Hungarian  Switzerland  VA Long Beach
+age              0.0        0.0          0.0            0.0
+sex              0.0        0.0          0.0            0.0
+cp_asympt        0.0        0.0          0.0            0.0
+trestbps         0.0        0.0          2.0           28.0
+chol             0.0        8.0        100.0           28.0
+fbs              0.0        3.0         61.0            4.0
+restecg          0.0        0.0          1.0            0.0
+thalach          0.0        0.0          1.0           26.0
+exang            0.0        0.0          1.0           26.0
+oldpeak          0.0        0.0          5.0           28.0
+    test_site   n  prevalence   AUC  AUC_lo  AUC_hi  cal_slope  cal_in_the_large  brier  brier_after_intercept_update  predictors_used
+    Cleveland 303        0.46 0.879   0.839   0.917       1.10             -0.40  0.145                         0.139               10
+    Hungarian 294        0.36 0.886   0.841   0.923       1.03             -1.01  0.151                         0.123               10
+  Switzerland 123        0.93 0.727   0.489   0.936       0.63              2.82  0.190                         0.056                9
+VA Long Beach 200        0.74 0.751   0.665   0.826       0.57              0.17  0.169                         0.167               10
